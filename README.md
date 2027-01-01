@@ -1,2 +1,2 @@
-# shazam-alladin
-Telegram music recognition bot
+python-telegram-bot==21.10
+httpx==0.28.1
